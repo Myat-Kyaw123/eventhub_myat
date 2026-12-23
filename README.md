@@ -84,6 +84,3 @@ API endpoints were tested using Postman.
 
 Myat Kyaw
 
-## Repository
-
-https://github.com/Jayso2942002/eventhub
