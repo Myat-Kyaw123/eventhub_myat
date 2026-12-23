@@ -82,7 +82,7 @@ API endpoints were tested using Postman.
 
 ## Author
 
-Jay So
+Myat Kyaw
 
 ## Repository
 
